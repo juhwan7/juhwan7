@@ -1,7 +1,7 @@
 {
-  "fingerprint": "c044677f1007a081f208518cce728bcaf5e30fa655897ffda0d6732bcd55d17a",
-  "generated_at": "2026-12-05T07:26:35.933050+09:00",
-  "featured_repo": "korea-market-behavior-lab",
+  "fingerprint": "b4b43f6564e8f97875833109117256ba5f92c4995988e4d111ac681510f0ef82",
+  "generated_at": "2026-12-06T03:03:43.231122+09:00",
+  "featured_repo": "market-memo",
   "repositories": {
     "stock-autoresearch": {
       "default_branch": "main",
