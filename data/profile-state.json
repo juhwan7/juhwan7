@@ -1,7 +1,7 @@
 {
-  "fingerprint": "b4b43f6564e8f97875833109117256ba5f92c4995988e4d111ac681510f0ef82",
-  "generated_at": "2026-12-06T03:03:43.231122+09:00",
-  "featured_repo": "market-memo",
+  "fingerprint": "bf6f0ba5d831aa1dd4ed74bdd8deb128251ff636f41e94bb3bb1e819fb2bdc66",
+  "generated_at": "2026-12-07T02:56:19.473791+09:00",
+  "featured_repo": "starship-launch-experience",
   "repositories": {
     "stock-autoresearch": {
       "default_branch": "main",
