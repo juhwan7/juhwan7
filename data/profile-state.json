@@ -1,7 +1,7 @@
 {
-  "fingerprint": "8a95c7dab9540bee078429fa4667e1ebbaa78208562d1fa9371346ea2d29b01c",
-  "generated_at": "2026-12-21T04:15:12.897984+09:00",
-  "featured_repo": "evo-3d-game",
+  "fingerprint": "8dad000ac52340b179a0081e364f0c00d82c9a643725424f550c8c700230cf81",
+  "generated_at": "2026-12-22T06:06:30.217190+09:00",
+  "featured_repo": "stock-autoresearch",
   "repositories": {
     "stock-autoresearch": {
       "default_branch": "main",
